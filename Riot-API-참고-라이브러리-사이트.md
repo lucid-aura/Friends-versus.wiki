@@ -1,0 +1,1 @@
+https://riot-api-libraries.readthedocs.io/en/latest/index.html
